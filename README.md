@@ -7,6 +7,10 @@
 An entry for make.fun's bounty on the most money contributed to bounties you launch. The entry is the
 bounty itself, run on make.fun; this repository only names it.
 
+## The bounty
+
+[The Most Dramatic Way to Leave a Group Chat](https://make.fun/bounty/u-caizhaoqing1028-hash-the-most-dramatic-way-to-leave-3b2b7ba1): $2 in prizes, $0.40 to enter.
+
 ## Files
 
 - `BOUNTY.json`: the bounties to be counted.
